@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Piece | إنذار الريد في ROB RUN</title>
+<meta name="description" content="برنامج ويندوز ينبهك أنت والعيال بالصوت والشاشة أول ما ينرَيد بيت واحد منكم في ROB RUN.">
+<meta property="og:title" content="One Piece | إنذار الريد في ROB RUN">
+<meta property="og:description" content="إذا انرَيد بيت واحد منكم، يرن الإنذار عند الكل.">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="BarlowCondensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">روح للمحتوى</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" dir="ltr" aria-label="One Piece"><b>ONE</b><span><i>PIECE</i></span></a>
+    <nav aria-label="أقسام الصفحة">
+      <a href="#how">كيف يشتغل</a>
+      <a href="#setup">التركيب</a>
+      <a href="#help">الأسئلة</a>
+    </nav>
+    <a class="btn solid small" href="https://github.com/RayFight1/one-piece/releases/latest/download/OnePiece.zip">تنزيل</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="intro">
+        <h1><span dir="ltr">ONE <em>PIECE</em></span><small>إنذار الريد في ROB RUN</small></h1>
+        <p>إذا انرَيد بيت واحد منكم، يرن الإنذار على أجهزة العيال كلهم، حتى اللي مقفل اللعبة.</p>
+        <div class="actions">
+          <a class="btn solid" href="https://github.com/RayFight1/one-piece/releases/latest/download/OnePiece.zip">نزّل البرنامج</a>
+          <button class="btn line" type="button" id="hear" aria-pressed="false">اسمع الإنذار</button>
+        </div>
+        <p class="fact">مجاني، لويندوز 64 بت، حجمه <bdi>82 MB</bdi></p>
+      </div>
+
+      <div class="alert" id="alert" dir="ltr" lang="en" role="img" aria-label="شكل نافذة الإنذار: Raid in progress">
+        <div class="alert-card">
+          <div class="alert-top"><span class="logo"><b>ONE</b><span><i>PIECE</i></span></span><span>Khalid, 21:30</span></div>
+          <p class="alert-title">RAID <em>IN PROGRESS</em></p>
+          <p class="alert-sub">Someone is breaking into a crew base. Get in the game now.</p>
+          <div class="alert-keys"><span class="btn solid">STOP ALARM</span><span class="btn line">NOT A RAID</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>كيف يشتغل</h2>
+      <div class="cells">
+        <article class="lead">
+          <h3>يقرأ شات اللعبة</h3>
+          <p>واحد منكم يكون داخل اللعبة. البرنامج يقرأ الشات من الشاشة، ويمسك أي سطر أحمر أو رسالة ريد.</p>
+        </article>
+        <article>
+          <h3>يبلغ العيال كلهم</h3>
+          <p>التنبيه يوصل لكل جهاز عنده نفس كود العيال، ويوصل للجوال بعد.</p>
+        </article>
+        <article>
+          <h3>يرن لين توقفه</h3>
+          <p>صوت يتكرر ونافذة فوق كل شي، وفيها رسالة اللعبة واسم اللي مسكها. إذا ما وقفته، يسكت بعد 10 دقايق.</p>
+        </article>
+      </div>
+      <p class="must"><strong>لازم واحد منكم على الأقل داخل اللعبة.</strong> إذا طلعتوا كلكم، ما فيه شي يقرأ الشات وما راح يجيكم إنذار.</p>
+    </div>
+  </section>
+
+  <section id="setup">
+    <div class="wrap">
+      <h2>التركيب</h2>
+      <ol class="steps">
+        <li>
+          <h3>نزّل وفك الضغط</h3>
+          <p>حط مجلد <bdi>OnePiece</bdi> في مسار كله إنجليزي، مثل <code>C:\OnePiece</code>. إذا كان داخل "المستندات" أو أي مجلد عربي، ما يشتغل.</p>
+        </li>
+        <li>
+          <h3>شغّل <bdi>OnePiece.exe</bdi></h3>
+          <p>البرنامج مو موقّع، فممكن يطلع لك تحذير من ويندوز. اضغط <bdi>More info</bdi> ثم <bdi>Run anyway</bdi>.</p>
+        </li>
+        <li>
+          <h3>اكتب اسمك وكود العيال</h3>
+          <p>أول واحد فيكم يضغط <bdi>Create a crew</bdi> وينسخ الكود. الباقين يلصقون نفس الكود ويضغطون <bdi>Join crew</bdi>.</p>
+        </li>
+        <li>
+          <h3>جرب الإنذار</h3>
+          <p>اضغط يمين على أيقونة البرنامج جنب الساعة، واختر <bdi>Test alarm for everyone</bdi>. لازم يرن عند الكل.</p>
+        </li>
+      </ol>
+      <div class="cells two">
+        <article>
+          <h3>داخل اللعبة</h3>
+          <ul>
+            <li>خل لغة اللعبة إنجليزي.</li>
+            <li>خل الشات ظاهر.</li>
+            <li>شغّلها <bdi>Borderless</bdi> أو <bdi>Windowed</bdi>.</li>
+            <li>لا تصغّر النافذة. عادي تفتح برامج فوقها.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>على الجوال</h3>
+          <ul>
+            <li>نزّل تطبيق <a href="https://ntfy.sh/" rel="noopener">ntfy</a> للآيفون أو الأندرويد.</li>
+            <li>اضغط + واكتب كود العيال مكان اسم القناة.</li>
+            <li>تلقى الكود في قائمة البرنامج: <bdi>Copy crew code</bdi>.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="help">
+    <div class="wrap help">
+      <h2>الأسئلة</h2>
+      <div class="faq">
+        <details open>
+          <summary>لازم اللعبة تكون مفتوحة عندي؟</summary>
+          <p>لا. يكفي واحد منكم داخلها. البرنامج عندك يشتغل مع الويندوز ويستنى التنبيه.</p>
+        </details>
+        <details>
+          <summary>هل يقرأ ملفات اللعبة أو يلعب عني؟</summary>
+          <p>لا. ياخذ صورة من نافذة اللعبة ويقرأ الشات منها. ما يدخل على ذاكرة اللعبة ولا يضغط أي زر فيها.</p>
+        </details>
+        <details>
+          <summary>رن وما كان فيه ريد، وش أسوي؟</summary>
+          <p>اضغط <bdi>NOT A RAID</bdi>. جهازك ما راح ينبهك على نفس الرسالة مرة ثانية.</p>
+        </details>
+        <details>
+          <summary>مين يقدر يشوف تنبيهاتنا؟</summary>
+          <p>أي أحد عنده كود العيال يقدر يشوفها ويرسل تنبيهات. أرسله في الخاص ولا تحطه في روم عام. التنبيهات تمر على خدمة <bdi>ntfy.sh</bdi>.</p>
+        </details>
+        <details>
+          <summary>كيف أوقفه أو أكتمه؟</summary>
+          <p>اضغط يمين على أيقونته جنب الساعة. تقدر تكتم الصوت ساعة، أو توقف تشغيله مع الويندوز، أو تقفله.</p>
+        </details>
+        <details>
+          <summary>هل هو مضمون؟</summary>
+          <p>لا تعتمد عليه لحاله. يقرأ الشات من الشاشة وممكن يفوته سطر. الإنذار بين الأجهزة مجرّب، أما على ريد حقيقي فلسه ما جربناه.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="get">
+        <div><h2>نزّل <bdi>One Piece</bdi></h2><p>ملف واحد مضغوط، بدون تسجيل.</p></div>
+        <a class="btn solid" href="https://github.com/RayFight1/one-piece/releases/latest/download/OnePiece.zip">نزّل البرنامج</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>مبني على <a href="https://novexplay.com" rel="noopener">RobRunAlerts</a> برخصة MIT. مو تابع لشركة Kefir ولا للعبة ROB RUN.</p>
+  </div>
+</footer>
+
+<audio id="sound" src="alarm.wav" preload="none"></audio>
+<script>
+  const b = document.getElementById('hear'), s = document.getElementById('sound'), a = document.getElementById('alert');
+  const set = on => { b.textContent = on ? 'وقف الصوت' : 'اسمع الإنذار'; b.setAttribute('aria-pressed', on); a.classList.toggle('ringing', on); };
+  b.addEventListener('click', async () => {
+    if (!s.paused) return s.pause();
+    s.currentTime = 0;
+    try { await s.play(); } catch { b.textContent = 'ما اشتغل الصوت'; }
+  });
+  s.addEventListener('play', () => set(true));
+  s.addEventListener('pause', () => set(false));
+</script>
+</body>
+</html>
