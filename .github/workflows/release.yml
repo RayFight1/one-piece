@@ -14,8 +14,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat OnePiece.zip.part* > /tmp/OnePiece.zip
-          echo "9b23fffc957e68ab70460621fc3300383d9593a0e50271071d325823adb2dadd  /tmp/OnePiece.zip" | sha256sum -c
-          gh release create v1.1 /tmp/OnePiece.zip --title 'One Piece 1.1' --notes 'Better at reading the under attack message, and checks chat more often. Setup: https://rayfight1.github.io/one-piece/'
+          echo "befc447f89b75cbbf3ab2a482e11c4f50db2a9743099565537ca7faa9e9881a9  /tmp/OnePiece.zip" | sha256sum -c
+          gh release create v1.2 /tmp/OnePiece.zip --title 'One Piece 1.2' --notes 'Alerts show whose base is attacked. Optional phone alarm through Pushover. Asks for your name until you set one. Setup: https://rayfight1.github.io/one-piece/'
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git rm -q OnePiece.zip.part*
